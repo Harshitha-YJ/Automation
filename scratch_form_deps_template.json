@@ -1,0 +1,38 @@
+{
+  "dependencies": [
+    {
+      "id": "33019353",
+      "name": "text_file_upload",
+      "path": "Automation Anywhere\\Bots\\text_file_upload",
+      "size": "1025",
+      "type": "application/vnd.aa.form",
+      "dependencyType": "NONE",
+      "url": "https://community.cloud.automationanywhere.digital/v1/repository/924492/33019353/download?version=latest",
+      "requiredByFileId": "0",
+      "version": "2",
+      "lockedBy": "0",
+      "botStatus": "NEW",
+      "permission": {
+        "delete": false,
+        "download": false,
+        "upload": false,
+        "run": false,
+        "publishBotstore": false,
+        "viewContent": false,
+        "clone": false,
+        "editContent": false,
+        "createFolder": false,
+        "move": false,
+        "cancelCheckout": false,
+        "revertCheckout": false,
+        "viewHistory": false,
+        "labelBots": false,
+        "manage": false
+      },
+      "versionNumber": "0",
+      "label": "",
+      "etag": "1784284846",
+      "tags": []
+    }
+  ]
+}

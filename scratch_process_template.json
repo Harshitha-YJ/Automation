@@ -1,0 +1,176 @@
+{
+  "nodes": [
+    {
+      "commandName": "InitialStep",
+      "packageName": "HBCWorkflow",
+      "uid": "468cf930-dbcc-4051-a0c7-720bbe21d264",
+      "attributes": [
+        {
+          "name": "caseTitle",
+          "value": {
+            "type": "STRING",
+            "string": "Upload Form Request"
+          }
+        },
+        {
+          "name": "stepTitle",
+          "value": {
+            "type": "STRING",
+            "string": "Request Creation"
+          }
+        },
+        {
+          "name": "initMethod",
+          "value": {
+            "string": "INIT_BY_INPUT"
+          }
+        },
+        {
+          "name": "aaFileStorage",
+          "value": {
+            "type": "STRING",
+            "string": "aari"
+          }
+        },
+        {
+          "name": "piiTag",
+          "value": {
+            "type": "STRING",
+            "string": ""
+          }
+        }
+      ],
+      "children": [
+        {
+          "children": [],
+          "attributes": [
+            {
+              "name": "stepId",
+              "value": {
+                "string": "2a3ea191-0af1-4328-934d-ef1e0906ad58"
+              }
+            }
+          ],
+          "commandName": "schedule",
+          "packageName": "HBCWorkflow",
+          "uid": "1e3fe54e-b7b9-4419-9933-cbbdf35022b6"
+        }
+      ],
+      "layout": {
+        "x": 140,
+        "y": 140,
+        "outgoingEdgeSelfHandle": "HANDLEBOTTOM"
+      }
+    },
+    {
+      "commandName": "FormStep",
+      "packageName": "HBCWorkflow",
+      "uid": "2a3ea191-0af1-4328-934d-ef1e0906ad58",
+      "attributes": [
+        {
+          "name": "stepAlias",
+          "value": {
+            "type": "STRING",
+            "string": "Form"
+          }
+        },
+        {
+          "name": "stepTitle",
+          "value": {
+            "type": "STRING",
+            "string": ""
+          }
+        },
+        {
+          "name": "hidden",
+          "value": {
+            "type": "BOOLEAN",
+            "boolean": "false"
+          }
+        },
+        {
+          "name": "readOnly",
+          "value": {
+            "type": "BOOLEAN",
+            "boolean": "false"
+          }
+        },
+        {
+          "name": "formButtons",
+          "value": {
+            "dictionary": [
+              {
+                "value": {
+                  "string": "primary"
+                },
+                "key": "upload"
+              }
+            ],
+            "type": "DICTIONARY"
+          }
+        },
+        {
+          "name": "showInRequested",
+          "value": {
+            "type": "BOOLEAN",
+            "boolean": false
+          }
+        },
+        {
+          "name": "stepInput",
+          "value": {
+            "type": "TASKBOT",
+            "taskbotFile": {
+              "type": "FILE",
+              "string": "repository:///Automation%20Anywhere/Bots/text_file_upload"
+            },
+            "taskbotInput": {
+              "type": "DICTIONARY",
+              "dictionary": []
+            }
+          }
+        },
+        {
+          "name": "piiTag",
+          "value": {
+            "type": "STRING",
+            "string": ""
+          }
+        }
+      ],
+      "children": [
+        {
+          "commandName": "exit",
+          "packageName": "HBCWorkflow",
+          "uid": "f96edff6-98aa-4a41-b053-2a5560247956",
+          "attributes": [
+            {
+              "name": "caseExit",
+              "value": {
+                "string": "SUCCESS"
+              }
+            }
+          ],
+          "layout": {
+            "x": 140,
+            "y": 540,
+            "incomingEdgeSelfHandle": "HANDLETOP",
+            "incomingEdgeSourceHandle": "HANDLEBOTTOM"
+          }
+        }
+      ],
+      "layout": {
+        "x": 140,
+        "y": 340,
+        "incomingEdgeSelfHandle": "HANDLETOP",
+        "incomingEdgeSourceHandle": "HANDLEBOTTOM",
+        "outgoingEdgeSelfHandle": "HANDLEBOTTOM"
+      }
+    }
+  ],
+  "orphans": [],
+  "swimlanes": [],
+  "swimlaneStacking": "LEFT_TO_RIGHT",
+  "variables": [],
+  "isProcessV2": true
+}
